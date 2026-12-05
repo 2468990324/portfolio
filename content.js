@@ -20,46 +20,46 @@ window.SITE_CONTENT = {
     "playLabel": "继续移动",
     "items": [
       {
-        "id": "84af7421-f76a-4533-a562-d08bc0fa2b4b",
-        "title": "新爱好",
-        "body": "",
-        "image": "",
+        "id": "21f16f0b-4f9e-4b62-84f2-17f86646b337",
+        "title": "游戏",
+        "body": "逆水寒",
+        "image": "media/6a335a3e-02c2-484c-a426-e3441490c42b-6a90048c3fff2834b9c449cf5a7de4b0.jpg",
         "imageAlt": ""
       },
       {
         "id": "hobby-photo",
         "title": "撸猫",
-        "body": "把日常里的光影留住。",
-        "image": "img/hobbies/photography.jpg",
-        "imageAlt": "暗色背景上的相机"
+        "body": "33猫 or 66猫",
+        "image": "media/a7e2d683-04ca-4f7c-836d-43ebd04ae080-6b3209e11fd68516b0133f88f3f7a2e6.jpg",
+        "imageAlt": ""
       },
       {
         "id": "hobby-hiking",
-        "title": "游戏",
-        "body": "让脚步带着视线走远一点。",
-        "image": "img/hobbies/hiking.jpg",
-        "imageAlt": "山峰上眺望湖泊的人"
+        "title": "胶膜",
+        "body": "复仇女神",
+        "image": "media/8d154492-380a-4cdc-9075-f1847cf77067-314ae165b6d2630800f16370f4e6bb6c.jpg",
+        "imageAlt": ""
       },
       {
         "id": "hobby-reading",
-        "title": "模型",
-        "body": "在书页之间，遇见新的视角。",
-        "image": "img/hobbies/reading.jpg",
-        "imageAlt": "打开的书与一杯咖啡"
+        "title": "木模",
+        "body": "方舟",
+        "image": "media/c04f7614-20fb-4c6a-8a6d-0289cebb5259-bc86b053c2c7cb4882e165b1745c0403.jpg",
+        "imageAlt": ""
       },
       {
         "id": "hobby-coffee",
         "title": "美食",
-        "body": "一杯咖啡，片刻留白。",
-        "image": "img/hobbies/coffee.jpg",
-        "imageAlt": "桌面上的咖啡杯"
+        "body": "",
+        "image": "media/31c697ee-ae20-4fa6-a9ed-fdfd24c9d13f-9afd3837819e9073d14e6ca7d03f8d66.jpg",
+        "imageAlt": ""
       },
       {
         "id": "hobby-film",
-        "title": "aigc",
-        "body": "给日常，留一点颗粒感。",
-        "image": "img/hobbies/film.jpg",
-        "imageAlt": "手持相机的人"
+        "title": "游戏",
+        "body": "霍格沃茨之遗",
+        "image": "media/20c95f3e-a5c2-41aa-877b-e95e54e609d4-be92b7b60ed83bb8640d73a9236fd449.jpg",
+        "imageAlt": ""
       }
     ]
   },
@@ -69,7 +69,7 @@ window.SITE_CONTENT = {
     "eyebrow": "DESIGN FIELD NOTES",
     "title": "不止界面，\n还有想法。",
     "intro": "一些设计观察、阅读收获，以及尚未定型的灵感。",
-    "sampleLabel": "示例手记",
+    "sampleLabel": "张子怡 · 手记",
     "items": [
       {
         "id": "note-observation",
@@ -173,7 +173,7 @@ window.SITE_CONTENT = {
   "site": {
     "name": "Zhang · 子怡",
     "title": "UI / 产品设计师作品集",
-    "resume": "resume/resume.pdf"
+    "resume": "media/58431215-670d-4117-82bc-010cb4fbcf28-张子怡求职意向.pdf"
   },
   "nav": {
     "portfolio": "作品",
@@ -201,7 +201,7 @@ window.SITE_CONTENT = {
   "hero": {
     "eyebrow": "UI / 产品设计",
     "name": "Zhang · 子怡",
-    "role": "UI/UX设计师",
+    "role": "UI设计师",
     "summary": "关注数字产品的体验与视觉表达，擅长界面设计、交互梳理与设计系统。",
     "statement": "让复杂的功能，变成清晰而有温度的体验。",
     "primaryCta": "查看作品集",
@@ -266,104 +266,104 @@ window.SITE_CONTENT = {
       "intro": "西亚斯会员商城是一个集购物、会员权益、社区种草于一体的综合性会员电商平台。平台涵盖生鲜果蔬、餐饮美食、时尚服饰、美妆个护、数码家电等全品类商品，提供限时秒杀、积分兑换、优惠券、每日签到等丰富玩法；同时构建银卡、金卡、黑卡多级会员成长体系，尊享停车、寄存、生日礼等专属权益。更有「发现种草」社区，让购物分享与生活灵感在这里流动，为用户打造一站式品质生活消费圈。",
       "role": "",
       "metric": "",
-      "cover": "media/912da1cb-e333-4e2d-bdaa-5fb3c9fec486-1.png",
+      "cover": "media/8015ad74-95ff-4e34-914c-630c7267738a-1.jpg",
       "featured": false,
       "media": [
         {
-          "id": "912da1cb-e333-4e2d-bdaa-5fb3c9fec486",
-          "name": "1.png",
+          "id": "8015ad74-95ff-4e34-914c-630c7267738a",
+          "name": "1.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 8927356,
-          "src": "media/912da1cb-e333-4e2d-bdaa-5fb3c9fec486-1.png"
+          "mime": "image/jpeg",
+          "size": 1803127,
+          "src": "media/8015ad74-95ff-4e34-914c-630c7267738a-1.jpg"
         },
         {
-          "id": "25a8fb29-fdc7-467f-8a81-80c7f45bb260",
-          "name": "2.png",
+          "id": "5fc12b16-7831-4852-96bf-96b06a82061b",
+          "name": "2.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 11605466,
-          "src": "media/25a8fb29-fdc7-467f-8a81-80c7f45bb260-2.png"
+          "mime": "image/jpeg",
+          "size": 4081925,
+          "src": "media/5fc12b16-7831-4852-96bf-96b06a82061b-2.jpg"
         },
         {
-          "id": "e9d5aa8c-1261-46e4-9364-8fb2b738f800",
-          "name": "3.png",
+          "id": "0f58f575-8103-426c-84a9-451d5d6ee2d2",
+          "name": "3.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 2981510,
-          "src": "media/e9d5aa8c-1261-46e4-9364-8fb2b738f800-3.png"
+          "mime": "image/jpeg",
+          "size": 2182526,
+          "src": "media/0f58f575-8103-426c-84a9-451d5d6ee2d2-3.jpg"
         },
         {
-          "id": "f6ea0c8d-0204-4608-bdee-39291db46933",
-          "name": "4.png",
+          "id": "8c207f31-402b-4f67-8864-a77e47009183",
+          "name": "4.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 3051875,
-          "src": "media/f6ea0c8d-0204-4608-bdee-39291db46933-4.png"
+          "mime": "image/jpeg",
+          "size": 1910795,
+          "src": "media/8c207f31-402b-4f67-8864-a77e47009183-4.jpg"
         },
         {
-          "id": "15a3231f-2d35-4cf6-b1c9-3d3a3a5f6993",
-          "name": "5.png",
+          "id": "4041a4de-6684-43a6-8c1b-4886a09c3a7f",
+          "name": "5.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 4572322,
-          "src": "media/15a3231f-2d35-4cf6-b1c9-3d3a3a5f6993-5.png"
+          "mime": "image/jpeg",
+          "size": 1777545,
+          "src": "media/4041a4de-6684-43a6-8c1b-4886a09c3a7f-5.jpg"
         },
         {
-          "id": "63789dd2-e269-4805-a8a8-2f8ab0ddb793",
-          "name": "6.png",
+          "id": "cf99793f-78d3-48e8-972a-abd1fee03576",
+          "name": "6.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 5615572,
-          "src": "media/63789dd2-e269-4805-a8a8-2f8ab0ddb793-6.png"
+          "mime": "image/jpeg",
+          "size": 2042471,
+          "src": "media/cf99793f-78d3-48e8-972a-abd1fee03576-6.jpg"
         },
         {
-          "id": "7db32d70-f90d-4692-bc38-f7744feef429",
-          "name": "7.png",
+          "id": "206ea664-2678-4e18-9d2d-c4652153fb8c",
+          "name": "7.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 6391051,
-          "src": "media/7db32d70-f90d-4692-bc38-f7744feef429-7.png"
+          "mime": "image/jpeg",
+          "size": 2361565,
+          "src": "media/206ea664-2678-4e18-9d2d-c4652153fb8c-7.jpg"
         },
         {
-          "id": "454833aa-a152-4b48-a95a-4123264aed0c",
-          "name": "8.png",
+          "id": "4aae07d6-6b37-4667-a892-7eb8ee81ab77",
+          "name": "8.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 5777690,
-          "src": "media/454833aa-a152-4b48-a95a-4123264aed0c-8.png"
+          "mime": "image/jpeg",
+          "size": 2778187,
+          "src": "media/4aae07d6-6b37-4667-a892-7eb8ee81ab77-8.jpg"
         },
         {
-          "id": "96e89cbc-8e23-4c4b-87fc-6d27b26afe92",
-          "name": "9.png",
+          "id": "e8d442ac-aba9-480b-898d-2f2e86618452",
+          "name": "9.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 5419878,
-          "src": "media/96e89cbc-8e23-4c4b-87fc-6d27b26afe92-9.png"
+          "mime": "image/jpeg",
+          "size": 2452141,
+          "src": "media/e8d442ac-aba9-480b-898d-2f2e86618452-9.jpg"
         },
         {
-          "id": "bec69197-7fa0-4a4b-880e-8313d2995ecf",
-          "name": "10.png",
+          "id": "879cb0e9-117d-4ed7-8010-2808559b9187",
+          "name": "10.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 3973637,
-          "src": "media/bec69197-7fa0-4a4b-880e-8313d2995ecf-10.png"
+          "mime": "image/jpeg",
+          "size": 1933643,
+          "src": "media/879cb0e9-117d-4ed7-8010-2808559b9187-10.jpg"
         },
         {
-          "id": "39a4a903-29be-4ee6-a95a-a49174dea9ca",
-          "name": "11.png",
+          "id": "b81ab34d-0a23-4261-be5b-662ef91d5625",
+          "name": "11.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1711228,
-          "src": "media/39a4a903-29be-4ee6-a95a-a49174dea9ca-11.png"
+          "mime": "image/jpeg",
+          "size": 1159088,
+          "src": "media/b81ab34d-0a23-4261-be5b-662ef91d5625-11.jpg"
         },
         {
-          "id": "53c05e51-057b-4e71-870f-adfd357db896",
-          "name": "12.png",
+          "id": "ff084ed1-a25f-4b45-9b4e-fbb7676c3240",
+          "name": "12.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 10015458,
-          "src": "media/53c05e51-057b-4e71-870f-adfd357db896-12.png"
+          "mime": "image/jpeg",
+          "size": 1952708,
+          "src": "media/ff084ed1-a25f-4b45-9b4e-fbb7676c3240-12.jpg"
         }
       ],
       "gallerySimple": true,
@@ -401,104 +401,104 @@ window.SITE_CONTENT = {
       "intro": "集时鲜（Seasonal Fresh）​是一款专注新鲜食品和农产品在线购买与配送的生鲜电商 App。平台涵盖蔬菜、水果、肉类、海鲜水产、冷冻冷藏等全品类生鲜，支持限时抢购、今日爆品、会员积分与 VIP 特权等玩法，还内置菜谱社区，边买边学、下厨不愁。以清新绿色视觉与简洁易用的界面，为用户带来新鲜到家的一站式购物体验。",
       "role": "",
       "metric": "",
-      "cover": "media/195f7abd-3e80-40ad-b3c4-0d80a7213976-1.png",
+      "cover": "media/f9f9276d-dd2f-45fa-941b-bcb3b1a10753-1.jpg",
       "featured": false,
       "media": [
         {
-          "id": "195f7abd-3e80-40ad-b3c4-0d80a7213976",
-          "name": "1.png",
+          "id": "f9f9276d-dd2f-45fa-941b-bcb3b1a10753",
+          "name": "1.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 3136820,
-          "src": "media/195f7abd-3e80-40ad-b3c4-0d80a7213976-1.png"
+          "mime": "image/jpeg",
+          "size": 901232,
+          "src": "media/f9f9276d-dd2f-45fa-941b-bcb3b1a10753-1.jpg"
         },
         {
-          "id": "56502931-b013-4fd8-8dbc-9ba1b901ea6b",
-          "name": "2.png",
+          "id": "1ef7fc25-1c85-4bbf-b265-8addbfc354c3",
+          "name": "2.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1036027,
-          "src": "media/56502931-b013-4fd8-8dbc-9ba1b901ea6b-2.png"
+          "mime": "image/jpeg",
+          "size": 880232,
+          "src": "media/1ef7fc25-1c85-4bbf-b265-8addbfc354c3-2.jpg"
         },
         {
-          "id": "cff9997f-00b4-4d34-8ad1-14335939d0c8",
-          "name": "3.png",
+          "id": "9df8907e-b15c-4efd-ad11-e4b211db9c31",
+          "name": "3.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1119146,
-          "src": "media/cff9997f-00b4-4d34-8ad1-14335939d0c8-3.png"
+          "mime": "image/jpeg",
+          "size": 528945,
+          "src": "media/9df8907e-b15c-4efd-ad11-e4b211db9c31-3.jpg"
         },
         {
-          "id": "edd8eed4-b8e1-418f-9a0c-36165586b55f",
-          "name": "4.png",
+          "id": "f86187f5-b295-4106-a04f-cca1f18f23a0",
+          "name": "4.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 293059,
-          "src": "media/edd8eed4-b8e1-418f-9a0c-36165586b55f-4.png"
+          "mime": "image/jpeg",
+          "size": 486005,
+          "src": "media/f86187f5-b295-4106-a04f-cca1f18f23a0-4.jpg"
         },
         {
-          "id": "f71bebb6-6cfd-48f5-9d91-f2b8d8e36033",
-          "name": "5.png",
+          "id": "d71ad618-a9fe-4b0b-a745-fcae4f0e0cdc",
+          "name": "5.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1160846,
-          "src": "media/f71bebb6-6cfd-48f5-9d91-f2b8d8e36033-5.png"
+          "mime": "image/jpeg",
+          "size": 851055,
+          "src": "media/d71ad618-a9fe-4b0b-a745-fcae4f0e0cdc-5.jpg"
         },
         {
-          "id": "6ef9a507-d08c-420d-a8c4-41857e2bb6b5",
-          "name": "6.png",
+          "id": "a738fcab-4206-4928-afa9-c9ce44b9dbc2",
+          "name": "6.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 4103534,
-          "src": "media/6ef9a507-d08c-420d-a8c4-41857e2bb6b5-6.png"
+          "mime": "image/jpeg",
+          "size": 1863744,
+          "src": "media/a738fcab-4206-4928-afa9-c9ce44b9dbc2-6.jpg"
         },
         {
-          "id": "c7ce953e-b230-4e46-9a4e-9042f96fc842",
-          "name": "7.png",
+          "id": "17a1490b-ee13-4eb3-b945-1eb91f77f7ce",
+          "name": "7.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 6546224,
-          "src": "media/c7ce953e-b230-4e46-9a4e-9042f96fc842-7.png"
+          "mime": "image/jpeg",
+          "size": 2509176,
+          "src": "media/17a1490b-ee13-4eb3-b945-1eb91f77f7ce-7.jpg"
         },
         {
-          "id": "31ad017a-77be-421a-b672-0b2ba0f947ba",
-          "name": "8.png",
+          "id": "591a78ad-2c5d-4401-b8ad-2fcbaf3a36c0",
+          "name": "8.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 6670347,
-          "src": "media/31ad017a-77be-421a-b672-0b2ba0f947ba-8.png"
+          "mime": "image/jpeg",
+          "size": 1927138,
+          "src": "media/591a78ad-2c5d-4401-b8ad-2fcbaf3a36c0-8.jpg"
         },
         {
-          "id": "4463cbff-1c22-410c-b6a0-bb6a048bec20",
-          "name": "9.png",
+          "id": "ab790733-8ecb-4a46-99ab-e27fa04b1bfe",
+          "name": "9.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1969735,
-          "src": "media/4463cbff-1c22-410c-b6a0-bb6a048bec20-9.png"
+          "mime": "image/jpeg",
+          "size": 1189637,
+          "src": "media/ab790733-8ecb-4a46-99ab-e27fa04b1bfe-9.jpg"
         },
         {
-          "id": "c9fffed9-e2ed-411d-8aa2-015bd1ada60a",
-          "name": "10.png",
+          "id": "453b81c9-de9a-48b8-bc7d-b01132c35fa9",
+          "name": "10.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 4200992,
-          "src": "media/c9fffed9-e2ed-411d-8aa2-015bd1ada60a-10.png"
+          "mime": "image/jpeg",
+          "size": 1469517,
+          "src": "media/453b81c9-de9a-48b8-bc7d-b01132c35fa9-10.jpg"
         },
         {
-          "id": "1eae7443-1c2e-47d9-bd06-dec2859af58b",
-          "name": "11.png",
+          "id": "4f803490-f80c-4336-bdcd-dd5e5dae3610",
+          "name": "11.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1967781,
-          "src": "media/1eae7443-1c2e-47d9-bd06-dec2859af58b-11.png"
+          "mime": "image/jpeg",
+          "size": 671657,
+          "src": "media/4f803490-f80c-4336-bdcd-dd5e5dae3610-11.jpg"
         },
         {
-          "id": "a99b1d43-8f27-4a76-a203-9d134acc0205",
-          "name": "12.png",
+          "id": "0e00d8df-e1bb-4ff0-a91f-05bca8feec3b",
+          "name": "12.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 8857574,
-          "src": "media/a99b1d43-8f27-4a76-a203-9d134acc0205-12.png"
+          "mime": "image/jpeg",
+          "size": 2322344,
+          "src": "media/0e00d8df-e1bb-4ff0-a91f-05bca8feec3b-12.jpg"
         }
       ],
       "gallerySimple": true,
@@ -536,96 +536,96 @@ window.SITE_CONTENT = {
       "intro": "以游戏视觉为语言，以商业表达为目标。本作品集完整呈现我在海报、UI、插画、KV、品牌等领域的探索与实践，感谢观看。",
       "role": "",
       "metric": "",
-      "cover": "media/a1079a2b-a729-46d2-845e-0eca496b0aea-1.png",
+      "cover": "media/0f1c1851-a73d-43e7-b30e-ec45fe838c20-1.jpg",
       "featured": false,
       "media": [
         {
-          "id": "a1079a2b-a729-46d2-845e-0eca496b0aea",
-          "name": "1.png",
+          "id": "0f1c1851-a73d-43e7-b30e-ec45fe838c20",
+          "name": "1.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 7653080,
-          "src": "media/a1079a2b-a729-46d2-845e-0eca496b0aea-1.png"
+          "mime": "image/jpeg",
+          "size": 1963557,
+          "src": "media/0f1c1851-a73d-43e7-b30e-ec45fe838c20-1.jpg"
         },
         {
-          "id": "7cf179d6-676c-4c8a-8cd7-8ef0fa48ae48",
-          "name": "2.png",
+          "id": "234edbe8-2a39-4ec6-a9fa-d9f49280db31",
+          "name": "2.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 8113268,
-          "src": "media/7cf179d6-676c-4c8a-8cd7-8ef0fa48ae48-2.png"
+          "mime": "image/jpeg",
+          "size": 1637186,
+          "src": "media/234edbe8-2a39-4ec6-a9fa-d9f49280db31-2.jpg"
         },
         {
-          "id": "d2c28542-f590-4472-a6a6-1890c445ddc4",
-          "name": "3.png",
+          "id": "a4acea40-4058-468d-9c0d-1c028cce15d5",
+          "name": "3.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 38314611,
-          "src": "media/d2c28542-f590-4472-a6a6-1890c445ddc4-3.png"
+          "mime": "image/jpeg",
+          "size": 10345561,
+          "src": "media/a4acea40-4058-468d-9c0d-1c028cce15d5-3.jpg"
         },
         {
-          "id": "002618f7-e64c-452f-b197-b24bf066fd51",
-          "name": "4.png",
+          "id": "d79a9cbd-fcb2-428a-a564-18735e7e9f71",
+          "name": "4.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 12860169,
-          "src": "media/002618f7-e64c-452f-b197-b24bf066fd51-4.png"
+          "mime": "image/jpeg",
+          "size": 5058795,
+          "src": "media/d79a9cbd-fcb2-428a-a564-18735e7e9f71-4.jpg"
         },
         {
-          "id": "3d6dd1c9-773e-4b64-b613-85fed1335c1a",
-          "name": "5.png",
+          "id": "4981c403-effc-4511-8711-613bf22e7f56",
+          "name": "5.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 14130334,
-          "src": "media/3d6dd1c9-773e-4b64-b613-85fed1335c1a-5.png"
+          "mime": "image/jpeg",
+          "size": 3887678,
+          "src": "media/4981c403-effc-4511-8711-613bf22e7f56-5.jpg"
         },
         {
-          "id": "7da362f9-a25a-4480-8e84-f2599e50fcb1",
-          "name": "6.png",
+          "id": "7718a18c-151d-4fc9-867d-9b5cb6d3e1ec",
+          "name": "6.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 8789106,
-          "src": "media/7da362f9-a25a-4480-8e84-f2599e50fcb1-6.png"
+          "mime": "image/jpeg",
+          "size": 2002724,
+          "src": "media/7718a18c-151d-4fc9-867d-9b5cb6d3e1ec-6.jpg"
         },
         {
-          "id": "b71cf7e4-c001-43b9-bcf4-e3923fa6dbb8",
-          "name": "7.png",
+          "id": "d9db8a45-6ace-46ad-a926-6a05bcbb4447",
+          "name": "7.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 20680144,
-          "src": "media/b71cf7e4-c001-43b9-bcf4-e3923fa6dbb8-7.png"
+          "mime": "image/jpeg",
+          "size": 5465353,
+          "src": "media/d9db8a45-6ace-46ad-a926-6a05bcbb4447-7.jpg"
         },
         {
-          "id": "15c2fe04-ef2d-4923-8f4c-62be740dea06",
-          "name": "8.png",
+          "id": "9f872511-594d-4a0d-a2df-4cbf7ce4b9fa",
+          "name": "8.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 32939081,
-          "src": "media/15c2fe04-ef2d-4923-8f4c-62be740dea06-8.png"
+          "mime": "image/jpeg",
+          "size": 7969210,
+          "src": "media/9f872511-594d-4a0d-a2df-4cbf7ce4b9fa-8.jpg"
         },
         {
-          "id": "2a573792-905c-4a87-b75a-88b337a19bba",
-          "name": "9.png",
+          "id": "fef9620b-3022-4d40-a405-5ee27d158d53",
+          "name": "9.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 40757863,
-          "src": "media/2a573792-905c-4a87-b75a-88b337a19bba-9.png"
+          "mime": "image/jpeg",
+          "size": 8920302,
+          "src": "media/fef9620b-3022-4d40-a405-5ee27d158d53-9.jpg"
         },
         {
-          "id": "b6c828cc-6c1a-4693-9785-432c12053d15",
-          "name": "10.png",
+          "id": "7a0ac6fb-652c-46d3-a6f4-7bfed704c120",
+          "name": "10.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 41395925,
-          "src": "media/b6c828cc-6c1a-4693-9785-432c12053d15-10.png"
+          "mime": "image/jpeg",
+          "size": 12478724,
+          "src": "media/7a0ac6fb-652c-46d3-a6f4-7bfed704c120-10.jpg"
         },
         {
-          "id": "0bd120d1-450b-490b-888e-71e71a2896c1",
-          "name": "11.png",
+          "id": "b21ff89b-7073-4340-9c70-b06490e694f4",
+          "name": "11.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 8067993,
-          "src": "media/0bd120d1-450b-490b-888e-71e71a2896c1-11.png"
+          "mime": "image/jpeg",
+          "size": 1939215,
+          "src": "media/b21ff89b-7073-4340-9c70-b06490e694f4-11.jpg"
         }
       ],
       "gallerySimple": true,
@@ -663,112 +663,112 @@ window.SITE_CONTENT = {
       "intro": "集时鲜后台管理系统是一款面向生鲜企业销售部门的 B 端 ERP 办公管理工具，覆盖商品、订单、会员、采购、仓库、财务、售后等核心业务模块。工作台以数据可视化呈现经营概况，订单管理支持实时状态追踪、高级筛选、一键打印与批量操作，助力企业整合内外资源、提升运营效率、降本增效。",
       "role": "",
       "metric": "",
-      "cover": "media/e8076c66-51e9-43c0-93aa-ee6fce0727d4-1.png",
+      "cover": "media/7f1bee99-e6b3-47ef-95ad-fa0438b50008-1.jpg",
       "featured": false,
       "media": [
         {
-          "id": "e8076c66-51e9-43c0-93aa-ee6fce0727d4",
-          "name": "1.png",
+          "id": "7f1bee99-e6b3-47ef-95ad-fa0438b50008",
+          "name": "1.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1282190,
-          "src": "media/e8076c66-51e9-43c0-93aa-ee6fce0727d4-1.png"
+          "mime": "image/jpeg",
+          "size": 660972,
+          "src": "media/7f1bee99-e6b3-47ef-95ad-fa0438b50008-1.jpg"
         },
         {
-          "id": "8c347842-7735-4498-8e41-9a7e0a842652",
-          "name": "2.png",
+          "id": "d866d03d-66e5-4e76-8063-cc6bf156ae3b",
+          "name": "2.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1175442,
-          "src": "media/8c347842-7735-4498-8e41-9a7e0a842652-2.png"
+          "mime": "image/jpeg",
+          "size": 552165,
+          "src": "media/d866d03d-66e5-4e76-8063-cc6bf156ae3b-2.jpg"
         },
         {
-          "id": "ff6d378d-1370-4564-8f6f-d3e6773df0d7",
-          "name": "3.png",
+          "id": "580503ff-78c0-4811-9ed1-1717544a8b1a",
+          "name": "3.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 503865,
-          "src": "media/ff6d378d-1370-4564-8f6f-d3e6773df0d7-3.png"
+          "mime": "image/jpeg",
+          "size": 407987,
+          "src": "media/580503ff-78c0-4811-9ed1-1717544a8b1a-3.jpg"
         },
         {
-          "id": "058cb28e-53e5-44f0-a80e-5b8345b35324",
-          "name": "4.png",
+          "id": "73611687-5167-43e3-b634-0bfec6641e3b",
+          "name": "4.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 665978,
-          "src": "media/058cb28e-53e5-44f0-a80e-5b8345b35324-4.png"
+          "mime": "image/jpeg",
+          "size": 348529,
+          "src": "media/73611687-5167-43e3-b634-0bfec6641e3b-4.jpg"
         },
         {
-          "id": "2e56d1e8-3ce7-4aa3-a8ca-20f6c9844fa7",
-          "name": "5.png",
+          "id": "d741a9d2-05ac-41b4-b3f4-20010f8cec37",
+          "name": "5.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 2371052,
-          "src": "media/2e56d1e8-3ce7-4aa3-a8ca-20f6c9844fa7-5.png"
+          "mime": "image/jpeg",
+          "size": 1787349,
+          "src": "media/d741a9d2-05ac-41b4-b3f4-20010f8cec37-5.jpg"
         },
         {
-          "id": "a948a8a8-ad08-4401-acd2-c9a9d94e7251",
-          "name": "6.png",
+          "id": "ece07574-720b-4030-bc99-133cc5ffd7de",
+          "name": "6.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 518202,
-          "src": "media/a948a8a8-ad08-4401-acd2-c9a9d94e7251-6.png"
+          "mime": "image/jpeg",
+          "size": 623729,
+          "src": "media/ece07574-720b-4030-bc99-133cc5ffd7de-6.jpg"
         },
         {
-          "id": "08262fee-06ab-449b-8642-5572844baf43",
-          "name": "7.png",
+          "id": "80d3196e-78e5-46a5-aa9d-717218e2eb1e",
+          "name": "7.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 199105,
-          "src": "media/08262fee-06ab-449b-8642-5572844baf43-7.png"
+          "mime": "image/jpeg",
+          "size": 507068,
+          "src": "media/80d3196e-78e5-46a5-aa9d-717218e2eb1e-7.jpg"
         },
         {
-          "id": "3b9631fe-6a98-4d84-9aca-fd1feec8e5b9",
-          "name": "8.png",
+          "id": "9f529d9a-25ba-4573-9dab-aef8b3a49794",
+          "name": "8.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1206871,
-          "src": "media/3b9631fe-6a98-4d84-9aca-fd1feec8e5b9-8.png"
+          "mime": "image/jpeg",
+          "size": 578001,
+          "src": "media/9f529d9a-25ba-4573-9dab-aef8b3a49794-8.jpg"
         },
         {
-          "id": "4cf59cdd-44ae-4f4a-866c-d025f6cc6848",
-          "name": "9.png",
+          "id": "85640ca2-6b37-4f53-95d4-278c505fbdfd",
+          "name": "9.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 993293,
-          "src": "media/4cf59cdd-44ae-4f4a-866c-d025f6cc6848-9.png"
+          "mime": "image/jpeg",
+          "size": 488540,
+          "src": "media/85640ca2-6b37-4f53-95d4-278c505fbdfd-9.jpg"
         },
         {
-          "id": "b82281ed-b56f-403b-9979-f8cce05afb23",
-          "name": "10.png",
+          "id": "5cb479ec-3201-4da9-948f-8a68ef60c9e0",
+          "name": "10.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 582916,
-          "src": "media/b82281ed-b56f-403b-9979-f8cce05afb23-10.png"
+          "mime": "image/jpeg",
+          "size": 533068,
+          "src": "media/5cb479ec-3201-4da9-948f-8a68ef60c9e0-10.jpg"
         },
         {
-          "id": "5c466c74-9a10-4370-8cb9-7a12b948e233",
-          "name": "11.png",
+          "id": "99c1457e-1b7c-4d1a-b2c0-6436607d84ef",
+          "name": "11.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 1201836,
-          "src": "media/5c466c74-9a10-4370-8cb9-7a12b948e233-11.png"
+          "mime": "image/jpeg",
+          "size": 962112,
+          "src": "media/99c1457e-1b7c-4d1a-b2c0-6436607d84ef-11.jpg"
         },
         {
-          "id": "1b34e06d-00b3-4426-90d6-a415547bd259",
-          "name": "12.png",
+          "id": "84f3b371-49bc-4d9c-b572-6a049ac99dac",
+          "name": "12.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 245503,
-          "src": "media/1b34e06d-00b3-4426-90d6-a415547bd259-12.png"
+          "mime": "image/jpeg",
+          "size": 513043,
+          "src": "media/84f3b371-49bc-4d9c-b572-6a049ac99dac-12.jpg"
         },
         {
-          "id": "cd46fed2-1f8c-4a28-8ab1-8554d73ec70f",
-          "name": "13.png",
+          "id": "a41e0889-5bdf-4fec-bdb2-f39b2c9bc9c3",
+          "name": "13.jpg",
           "kind": "image",
-          "mime": "image/png",
-          "size": 3359599,
-          "src": "media/cd46fed2-1f8c-4a28-8ab1-8554d73ec70f-13.png"
+          "mime": "image/jpeg",
+          "size": 1032530,
+          "src": "media/a41e0889-5bdf-4fec-bdb2-f39b2c9bc9c3-13.jpg"
         }
       ],
       "gallerySimple": true,
@@ -818,12 +818,12 @@ window.SITE_CONTENT = {
           "src": "media/4ae0ec55-3f58-4656-bacf-32d30f13ca0d-91f54070252540cdee8e6d7775655a78.png"
         },
         {
-          "id": "a43ca849-786e-4cb9-9ced-8f72d04fbba8",
+          "id": "128f8cf8-745b-4d1e-937a-337d53f905a7",
           "name": "小眼睛作品集ai视频.mp4",
           "kind": "video",
           "mime": "video/mp4",
-          "size": 160843144,
-          "src": "media/a43ca849-786e-4cb9-9ced-8f72d04fbba8-小眼睛作品集ai视频.mp4"
+          "size": 81912124,
+          "src": "media/128f8cf8-745b-4d1e-937a-337d53f905a7-小眼睛作品集ai视频.mp4"
         }
       ],
       "gallerySimple": true,
@@ -1269,9 +1269,9 @@ window.SITE_CONTENT = {
     },
     {
       "id": "c2e33438-521e-401a-b377-b578e49d6f54",
-      "category": "产品体验",
-      "title": "大屏",
-      "intro": "",
+      "category": "视觉探索",
+      "title": "《湖北省人口智慧城市》-可视化平台大屏设计",
+      "intro": "本作品集是「人口智慧城市可视化平台」数据大屏设计实践，以「数字湖北省人口智慧城市大屏」为核心项目。作品以深色科技风为基底，围绕蓝色主色构建文字、色彩与图表组件规范，通过 3D 立体地图、数据榜单、动态图表等模块呈现区域人口态势，展现从设计规范搭建到页面落地的完整可视化大屏设计能力。",
       "role": "",
       "metric": "",
       "cover": "media/0544b1e2-d5f5-452b-bab4-7fd31d47ec75-39.png",
@@ -1356,9 +1356,9 @@ window.SITE_CONTENT = {
     },
     {
       "id": "204456af-deb4-4066-81ff-0e10d24f702f",
-      "category": "产品体验",
-      "title": "运营",
-      "intro": "",
+      "category": "视觉探索",
+      "title": "2024-运营设计作品集",
+      "intro": "本作品集收录 2024 年运营视觉设计实践，涵盖运营 BANNER、主视觉插画与 H5 页面。作品以插画为语言，从清新自然的夏日派对、春日出游，到浓郁赛博感的「突破边界」主视觉，再到少儿教育与音乐节场景，每个项目均包含完整配色与细节推敲，展现从主题洞察到插画落地的运营设计能力。",
       "role": "",
       "metric": "",
       "cover": "media/c7c47baf-508b-4051-bbb6-8690216830e7-39.png",
@@ -1444,8 +1444,8 @@ window.SITE_CONTENT = {
     {
       "id": "c4d87cb6-bbc2-4276-a074-a720ee2e89da",
       "category": "产品体验",
-      "title": "新作品4-24",
-      "intro": "",
+      "title": "《智钱包APP》",
+      "intro": "「智钱包」——一款主打安全与易用的数字货币钱包 App。",
       "role": "",
       "metric": "",
       "cover": "media/5c3acd95-59bb-49ca-bd13-068a8447adef-04智钱包-1.png",
@@ -1650,9 +1650,9 @@ window.SITE_CONTENT = {
     },
     {
       "id": "df9b44c9-bc5f-419b-b0c0-ddba95b7f567",
-      "category": "产品体验",
-      "title": "新作品26-42",
-      "intro": "",
+      "category": "设计系统",
+      "title": "《顺销通Streamsell后台管理》",
+      "intro": "「顺销通 Streamsell」电商服装销售后台管理系统 B 端设计",
       "role": "",
       "metric": "",
       "cover": "media/04d12e61-3a43-4a12-a05f-81ad02542035-26顺销通-1.png",
@@ -1825,9 +1825,9 @@ window.SITE_CONTENT = {
     },
     {
       "id": "825e3ef0-4f52-4074-99b2-b39666ef7127",
-      "category": "产品体验",
-      "title": "新作品43-61",
-      "intro": "",
+      "category": "设计系统",
+      "title": "《管企天后台管理》",
+      "intro": "「管企天」——一款基于人工智能的项目管理云服务系统",
       "role": "",
       "metric": "",
       "cover": "media/b4b9e6fe-9110-4034-b6a3-b76365632d06-43管企天-1.png",
@@ -2060,18 +2060,25 @@ window.SITE_CONTENT = {
     "currentLabel": "至今",
     "items": [
       {
-        "company": "独立设计与创作 · 示例",
-        "role": "UI / 产品设计",
-        "period": "持续探索",
+        "company": "山东微盟商业管理有限公司",
+        "role": "UI 设计师",
+        "period": "2025.11-2026.112",
         "current": true,
-        "body": "关注产品体验、品牌表达与数字界面，用项目练习梳理需求、打磨交互与统一视觉。本段为模板演示经历。"
+        "body": "1.负责 C 端产品改版：喜姐炸串小程序、蓝天工单系统 App、智钱包数字货币钱包 App 的视觉升级；\n2.负责 B 端系统设计：丹尼斯管理后台、顺销通电商销售后台、管企天项目管理 SaaS 的 UI 设计，覆盖品\n3.牌规范搭建、产品框架梳理、组件与多端界面落地；\n4.负责 数据可视化大屏：人口智慧城市可视化平台设计，以 3D 地图为核心承载区域人口态势展示；\n5.负责 运营视觉与 AIGC：插画风格运营 BANNER、H5 主视觉设计，并运用 AI 工具完成科普动画、宣传片\n等内容创作。"
       },
       {
-        "company": "设计学习与积累 · 示例",
-        "role": "UI / 产品设计",
-        "period": "不断积累",
-        "current": false,
-        "body": "关注产品体验、品牌表达与数字界面，用项目练习梳理需求、打磨交互与统一视觉。本段为模板演示经历。"
+        "company": "青岛煜合文化科技有限公司",
+        "role": "UI / AI 设计师",
+        "period": "2025.06-2025.11",
+        "current": true,
+        "body": "在运用 Midjourney、Stable Diffusion、即梦 AI 等工具，制作 AI 报纸机的人像模版。\n制作报纸机外观贴纸以及报纸机大屏 UI。\n独立设计「AI 旅拍机」的小程序 UI。"
+      },
+      {
+        "company": "山东历战软件有限公司",
+        "role": "游戏 UI 设计师",
+        "period": "2023.06-2025.05",
+        "current": true,
+        "body": "制作「集时鲜」移动端 UI 及 erp 系统后台 UI 独立制作「阳光百邦」家政小程序页面 UI\n负 责 商 K 互 动 游 戏 的 视 觉 设 计 ， 包 含 《 狼 人 杀 》、《 谁 是 卧 底 》、《 海 龟 汤 》、\n《pandapong》、《生拼硬凑》等十余款游戏的页面设计。负责商 K 游戏的物料制作， 以 及所需的宣传片，\n游戏 CG、海龟汤 AI 视频演绎。\n负责《赤霄传奇》游戏主界面， 包括但不限于功能图标、活动专题页、付费充值页面。 制作该游戏上线所\n需的宣传图，CG 等物料。"
       }
     ]
   },
@@ -2126,7 +2133,7 @@ window.SITE_CONTENT = {
     "websiteLabel": "作品站",
     "website": "https://example.com",
     "resumeLabel": "下载简历 PDF",
-    "status": "开放交流 · 示例资料",
+    "status": "离职",
     "availability": "2周内",
     "qr": "wechat-qr.jpg"
   },
